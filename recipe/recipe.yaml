@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "7.3.1"
+  version: "7.4.0"
   python_check_max: "3.14"
   summary: |-
     A pure-python PDF library capable of splitting, merging, cropping, and transforming PDF files
@@ -13,10 +13,10 @@ recipe:
 
 source:
   - url: https://pypi.org/packages/source/p/pypdf/pypdf-${{ version }}.tar.gz
-    sha256: b4ff1c72c540a8491e7bab197e34eb4f21db5d92e4c962a66b1cf4abf336e234
+    sha256: dc7965d25055a11ede1fc1ea5c2a737505c46eb747f702f45b2c696eeaa524ec
     target_directory: dist
   - url: https://github.com/py-pdf/pypdf/archive/refs/tags/${{ version }}.tar.gz
-    sha256: f3874d74c2af2584467c1434ea97551413d9b056ee1d53a98e54aa22892186d5
+    sha256: fb7cd277c18cec218b1a2845f2a9980d250075f3a61f250ce199ca9126481f38
     target_directory: src
 
 build:
